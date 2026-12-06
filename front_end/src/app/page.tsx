@@ -334,7 +334,7 @@ export default function Page() {
         {error && (
           <div className="mb-4 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-800">
             <div className="font-semibold">Backend / request error</div>
-            <div className="mt-1 break-words">{error}</div>
+            <div className="mt-1  wrap-break-word">{error}</div>
             <div className="mt-1 text-xs text-red-700">The console will keep retrying automatically. Make sure the backend is running on {API_BASE}.</div>
           </div>
         )}
@@ -416,7 +416,7 @@ export default function Page() {
                       <span className="font-medium">{r.name}</span>
                       <span className={`text-xs font-semibold ${r.ok ? 'text-emerald-700' : 'text-red-700'}`}>{r.ok ? 'OK' : 'FAILED'}</span>
                     </div>
-                    <div className="mt-0.5 break-words text-xs opacity-90">{r.detail}</div>
+                    <div className="mt-0.5  wrap-break-word text-xs opacity-90">{r.detail}</div>
                   </li>
                 ))}
               </ul>
