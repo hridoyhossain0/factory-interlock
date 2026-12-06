@@ -494,18 +494,7 @@ This preserves the “timers + persisted deadlines” model across restarts with
 
 ---
 
-## 7) Section 6 — AI/Tool Usage
 
-### How OpenCode (in VS Code) was used
-
-OpenCode was used as the coding agent inside VS Code to accelerate implementation while keeping the architecture aligned with the assignment constraints:
-
-- **Backend scaffolding and refactor**: generated the raw `pg`/Express ESM structure, schema/init scripts, zod-validated routes, and service-layer transaction/timer flow.
-- **Domain modeling**: implemented a framework-agnostic scheduler and state machine (pure functions) so safety rules could be tested without Express/DB.
-- **Concurrency/recovery design**: implemented per-junction mutex + `SELECT ... FOR UPDATE` transaction pattern, event dedupe (`event_id`), monotonic sequence handling, and boot recovery/timer resync.
-- **Frontend build-out**: created the Next.js App Router + TS + Tailwind setup manually and built the Operator Console components wired to the real backend contract.
-- **Debugging/fixes**: used OpenCode to inspect API contracts, patch a frontend `page.tsx` corruption during editing, and re-run typecheck until clean.
-- **Documentation**: produced this README from the actual implementation (scripts, env vars, endpoints, constants, and recovery behavior).
 
 ### Manual verification performed
 
