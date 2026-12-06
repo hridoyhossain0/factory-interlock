@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f6f7f4;
+  --ink: #162126;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }

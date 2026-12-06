@@ -1,0 +1,14 @@
+{"timestamp":"00:00:02.731","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:02.731","source":"Server","level":"LOG","message":"  We detected TypeScript in your project and reconfigured your tsconfig.json file for you."}
+{"timestamp":"00:00:02.731","source":"Server","level":"LOG","message":"  The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:\n"}
+{"timestamp":"00:00:02.732","source":"Server","level":"LOG","message":"  \t- include was updated to add '.next/dev/types/**/*.ts'"}
+{"timestamp":"00:00:02.732","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:02.732","source":"Server","level":"LOG","message":"  The following mandatory changes were made to your tsconfig.json:\n"}
+{"timestamp":"00:00:02.732","source":"Server","level":"LOG","message":"  \t- jsx was set to react-jsx (next.js uses the React automatic runtime)"}
+{"timestamp":"00:00:02.732","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:03.193","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:03.195","source":"Server","level":"LOG","message":"✓ Generated AGENTS.md for AI agents. Set `agentRules: false` in next.config to disable."}
+{"timestamp":"00:00:03.201","source":"Server","level":"LOG","message":"✓ Generated upgrade instructions in AGENTS.md. Set `experimental.agentUpgrade: false` in next.config to disable."}
+{"timestamp":"00:00:17.239","source":"Server","level":"LOG","message":"  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (0.5s elapsed so far; last modified: \"\\\\\\\\?\\\\C:\\\\Users\\\\Hridoy\\\\Desktop\\\\factory-interlock\\\\front_end\\\\node_modules\\\\next\\\\dist\\\\esm\\\\server\\\\resume-data-cache\")."}
+{"timestamp":"00:00:19.241","source":"Server","level":"LOG","message":"○ Compiling / ..."}
+{"timestamp":"00:00:22.100","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
